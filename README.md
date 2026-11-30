@@ -12,6 +12,10 @@ Pakistan
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
@@ -58,15 +62,26 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 ## Projects
 
-**DataPulse Docker** — Dockerized multi-tier analytics ingestion stack using FastAPI, a worker, Postgres, Redis and Nginx. [View](https://github.com/umair935/datapulse-docker)
+**Cloud & DevOps**
 
-**LocalJobGuard** — Python-based local job monitoring system. [View](https://github.com/umair935/LocalJobGuard)
+| Project | What it is | Stack |
+|---|---|---|
+| [Pingboard](https://github.com/umair935/pingboard) | Self-hosted uptime monitor with a status page, Prometheus metrics, Grafana dashboard and alert rules | Python, Docker, Prometheus, Grafana |
+| [DataPulse](https://github.com/umair935/datapulse-docker) | Multi-tier analytics ingestion stack with an internal network, Docker secrets and non-root containers | FastAPI, Postgres, Redis, Nginx, Docker |
+| [LocalJobGuard](https://github.com/umair935/LocalJobGuard) | File-processing service hardened against denial of service: size and time limits, fair queueing, partial-work cleanup | Python, Flask, pytest |
 
-**TUF Campus Network Design** — Two-campus network in Cisco Packet Tracer using VLANs, OSPF and inter-VLAN routing. [View](https://github.com/umair935/TUF-Network-Design)
+**Mobile & Web**
 
-**Calculator App** — iOS-style calculator built with Flutter and Dart. [View](https://github.com/umair935/calculator-app)
+| Project | What it is | Stack |
+|---|---|---|
+| [Calculator App](https://github.com/umair935/calculator-app) | iOS-style calculator with a unit-tested calculation engine | Flutter, Dart |
+| [Portfolio](https://github.com/umair935/portfolio) | Personal site, [live here](https://umair935-portfolio.vercel.app) | HTML, CSS, JavaScript |
 
-**Portfolio Website** — Personal portfolio built with HTML, CSS and JavaScript. [Live](https://umair935-portfolio.vercel.app/#home)
+**Networking**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [TUF Campus Network](https://github.com/umair935/TUF-Network-Design) | Two-campus network design with VLANs, OSPF and inter-VLAN routing | Cisco Packet Tracer |
 
 ---
 
