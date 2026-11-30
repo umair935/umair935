@@ -21,14 +21,17 @@ Pakistan
 
 ## About
 
-BSIT student at The University of Faisalabad with hands-on experience in Flutter development, Firebase integration, and network design. Completed a Flutter Developer internship at Systems Limited, delivered freelance web and application projects, and designed a campus network in Cisco Packet Tracer. Currently a Cloud Intern at Hashx, working toward a career in Cloud and DevOps Engineering.
+BSIT student at The University of Faisalabad with hands-on experience in Flutter development, Firebase integration, and network design. Completed Flutter Developer internships at Systems Limited and Klash, an IT internship at Ibrahim Fibres, delivered freelance web and application projects, and designed a campus network in Cisco Packet Tracer. Currently a Cloud Intern at HashX Ltd., working toward a career in Cloud and DevOps Engineering.
 
 ---
 
 ## Experience
 
-**Cloud Intern** — Hashx (Remote) *Aug 2026 – Present*
-Working on AWS cloud setup and deployment tasks as part of a remote internship.
+**Cloud Intern** — HashX Ltd. (Remote, Part-time) *Apr 2026 – Present*
+Applying Linux, Docker and AWS skills to real-world cloud tasks; provisioning and configuring resources across AWS, Azure and GCP.
+
+**Flutter Developer Intern** — Klash (Private) Limited (Hybrid) *Jul 2026 – Sep 2026*
+Built cross-platform app features with Flutter and Dart using clean architecture and state management; integrated Firebase (Auth, Firestore, Storage, Push Notifications) and REST APIs.
 
 **IT Intern** — Ibrahim Fibres Ltd. *Aug 2026 – Sep 2026*
 6-week on-site internship (9 to 5) covering Networking, Database (Oracle SQL), ERP, Network & Security, and Data Center Infrastructure (DCI) rotations.
@@ -48,7 +51,7 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 **Programming & Development** Flutter & Dart, JavaScript, Python, C++
 
-**Cloud & DevOps** Docker, Linux, AWS (Console)
+**Cloud & DevOps** AWS (EC2, S3, IAM, VPC), Azure, GCP, Linux, Bash, Docker, Docker Compose, Nginx
 
 **Database & Backend** Firebase (Authentication, Firestore), MySQL, Oracle SQL
 
@@ -88,6 +91,15 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 ## Education
 
 **BS Information Technology** — The University of Faisalabad *2023 – 2027*
+
+---
+
+## Certifications
+
+- DEV WEEKEND — Cloud & AI Bootcamp, AWS Student Builder Group, Quaid-i-Azam University *(Jul 2026)*
+- Supervised Learning with scikit-learn, DataCamp *(Nov 2026)*
+- Technical Support Fundamentals, Google via Coursera *(Jul 2026)*
+- Practical Live Bug Bounty & Pentesting Workshop, CCSDF *(May 2026)*
 
 ---
 
