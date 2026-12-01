@@ -69,6 +69,7 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 | Project | What it is | Stack |
 |---|---|---|
+| [docker-mcp-lite](https://github.com/umair935/docker-mcp-lite) | MCP server that lets AI assistants inspect Docker containers; read-only by default, restarts only for allowed names | Python, Docker, MCP |
 | [Pingboard](https://github.com/umair935/pingboard) | Self-hosted uptime monitor with a status page, Prometheus metrics, Grafana dashboard and alert rules | Python, Docker, Prometheus, Grafana |
 | [DataPulse](https://github.com/umair935/datapulse-docker) | Multi-tier analytics ingestion stack with an internal network, Docker secrets and non-root containers | FastAPI, Postgres, Redis, Nginx, Docker |
 | [LocalJobGuard](https://github.com/umair935/LocalJobGuard) | File-processing service hardened against denial of service: size and time limits, fair queueing, partial-work cleanup | Python, Flask, pytest |
@@ -77,6 +78,7 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Khata Split](https://github.com/umair935/khata-split) | Offline expense splitting in PKR with equal, exact and percentage splits and minimal settle-up | Flutter, Dart, Material 3 |
 | [Calculator App](https://github.com/umair935/calculator-app) | iOS-style calculator with a unit-tested calculation engine | Flutter, Dart |
 | [Portfolio](https://github.com/umair935/portfolio) | Personal site, [live here](https://umair935-portfolio.vercel.app) | HTML, CSS, JavaScript |
 
