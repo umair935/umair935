@@ -16,6 +16,8 @@ Pakistan
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 ---
 
@@ -57,6 +59,12 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 **Tools & Platforms** Git & Version Control, WordPress
 
+**AI & Data**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ollama-rag-stack](https://github.com/umair935/ollama-rag-stack) | Ask questions about your own PDFs with a local LLM, answers cite the source pages | Python, Ollama, Docker Compose |
+
 **Networking** Cisco Networking, Windows
 
 **Design** UI/UX Design
@@ -69,6 +77,9 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 | Project | What it is | Stack |
 |---|---|---|
+| [gitops-kind-lab](https://github.com/umair935/gitops-kind-lab) | Local Kubernetes lab: kind cluster, Helm chart and Argo CD deploying from Git, tested on kind in CI | Kubernetes, Helm, Argo CD |
+| [cloudfront-deploy-kit](https://github.com/umair935/cloudfront-deploy-kit) | Terraform for a private S3 + CloudFront site, deployed by GitHub Actions through OIDC with no stored keys | Terraform, AWS, GitHub Actions |
+| [aws-cost-bot](https://github.com/umair935/aws-cost-bot) | Daily AWS bill on Telegram with forecast and budget alerts, from a scheduled Lambda | AWS Lambda, SAM, Python |
 | [docker-mcp-lite](https://github.com/umair935/docker-mcp-lite) | MCP server that lets AI assistants inspect Docker containers; read-only by default, restarts only for allowed names | Python, Docker, MCP |
 | [Pingboard](https://github.com/umair935/pingboard) | Self-hosted uptime monitor with a status page, Prometheus metrics, Grafana dashboard and alert rules | Python, Docker, Prometheus, Grafana |
 | [DataPulse](https://github.com/umair935/datapulse-docker) | Multi-tier analytics ingestion stack with an internal network, Docker secrets and non-root containers | FastAPI, Postgres, Redis, Nginx, Docker |
@@ -78,6 +89,8 @@ Developed mobile app features using Flutter and Dart in a professional team sett
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Salah Times](https://github.com/umair935/salah-times-flutter) | Offline prayer times for 22 Pakistani cities with countdown and Qibla, tested against published timetables | Flutter, Dart |
+| [Wi-Fi QR](https://github.com/umair935/wifi-qr-flutter) | Create and scan Wi-Fi QR codes, with saved networks | Flutter, Dart |
 | [Khata Split](https://github.com/umair935/khata-split) | Offline expense splitting in PKR with equal, exact and percentage splits and minimal settle-up | Flutter, Dart, Material 3 |
 | [Calculator App](https://github.com/umair935/calculator-app) | iOS-style calculator with a unit-tested calculation engine | Flutter, Dart |
 | [Portfolio](https://github.com/umair935/portfolio) | Personal site, [live here](https://umair935-portfolio.vercel.app) | HTML, CSS, JavaScript |
