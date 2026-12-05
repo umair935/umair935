@@ -28,7 +28,7 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [campus-attend](https://github.com/umair935/campus-attend) | Class attendance with QR codes that rotate every 15 seconds, verified by a Cloud Function; Firestore rules tested on the emulator | Flutter, Firebase, TypeScript |
+| [campus-attend](https://github.com/umair935/campus-attend) | Class attendance with QR codes that rotate every 15 seconds, verified by a Cloud Function; Firestore rules tested on the emulator. [Live demo](https://umair935.github.io/campus-attend/) | Flutter, Firebase, TypeScript |
 | [multicloud-run](https://github.com/umair935/multicloud-run) | One container deployed to Cloud Run and Azure Container Apps with Terraform, shipped by GitHub Actions without cloud keys | Terraform, GCP, Azure |
 | [taskflow-api](https://github.com/umair935/taskflow-api) | Team task API with JWT auth, project roles, filtering and Alembic migrations, tested on SQLite and PostgreSQL | FastAPI, PostgreSQL, Docker |
 | [devsecops-pipeline](https://github.com/umair935/devsecops-pipeline) | CI that gates the build on CodeQL, gitleaks, pip-audit and Trivy, then publishes an SBOM and a cosign-signed image | GitHub Actions, Trivy, Sigstore |
@@ -52,9 +52,9 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [salah-times-flutter](https://github.com/umair935/salah-times-flutter) | Offline prayer times for 22 Pakistani cities with Qibla, tested against published timetables | Flutter |
-| [khata-split](https://github.com/umair935/khata-split) | Expense splitting in PKR with exact, equal and percentage splits and minimal settle-up | Flutter |
-| [wifi-qr-flutter](https://github.com/umair935/wifi-qr-flutter) | Create and scan Wi-Fi QR codes | Flutter |
+| [salah-times-flutter](https://github.com/umair935/salah-times-flutter) | Offline prayer times for 22 Pakistani cities with Qibla, tested against published timetables. [Live demo](https://umair935.github.io/salah-times-flutter/) | Flutter |
+| [khata-split](https://github.com/umair935/khata-split) | Expense splitting in PKR with exact, equal and percentage splits and minimal settle-up. [Live demo](https://umair935.github.io/khata-split/) | Flutter |
+| [wifi-qr-flutter](https://github.com/umair935/wifi-qr-flutter) | Create and scan Wi-Fi QR codes. [Live demo](https://umair935.github.io/wifi-qr-flutter/) | Flutter |
 | [calculator-app](https://github.com/umair935/calculator-app) | Calculator with a unit-tested calculation engine | Flutter |
 
 **Networking**
@@ -64,7 +64,12 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 | [netops-toolkit](https://github.com/umair935/netops-toolkit) | Audit Cisco IOS configs against a hardening baseline, find VLAN mistakes, back up configs over SSH | Python, Netmiko |
 | [TUF-Network-Design](https://github.com/umair935/TUF-Network-Design) | Two-campus university network with VLANs, OSPF and inter-VLAN routing | Cisco Packet Tracer |
 
-**Web:** [portfolio](https://github.com/umair935/portfolio), my personal site.
+**Web**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [projectbridge-pakistan](https://github.com/umair935/projectbridge-pakistan) | Companies post real problems, students form cross-university FYP teams, faculty supervise, finished projects can be licensed. [Live demo](https://projectbridge-pakistan.vercel.app) | Next.js, TypeScript, Tailwind |
+| [portfolio](https://github.com/umair935/portfolio) | My personal site. [Live](https://umair935-portfolio.vercel.app) | HTML, CSS, JavaScript |
 
 ## Experience
 
