@@ -14,6 +14,7 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
@@ -21,7 +22,7 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 - **Cloud infrastructure as code:** Terraform on AWS, Azure and GCP, with GitHub Actions deploying through OIDC federation instead of stored keys
 - **Containers and delivery:** Docker, Kubernetes with Helm and Argo CD, CI pipelines with security scanning, signed images and monitoring
-- **Backends and apps:** FastAPI and PostgreSQL APIs, Flutter apps on Firebase
+- **Backends and apps:** FastAPI and PostgreSQL APIs, Flutter apps on Firebase, native Android apps in Java
 - **Networks:** Cisco switching and routing, and Python tooling to audit and back up device configs
 
 ## Featured projects
@@ -55,6 +56,8 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 | [salah-times-flutter](https://github.com/umair935/salah-times-flutter) | Offline prayer times for 22 Pakistani cities with Qibla, tested against published timetables. [Live demo](https://umair935.github.io/salah-times-flutter/) | Flutter |
 | [khata-split](https://github.com/umair935/khata-split) | Expense splitting in PKR with exact, equal and percentage splits and minimal settle-up. [Live demo](https://umair935.github.io/khata-split/) | Flutter |
 | [wifi-qr-flutter](https://github.com/umair935/wifi-qr-flutter) | Create and scan Wi-Fi QR codes. [Live demo](https://umair935.github.io/wifi-qr-flutter/) | Flutter |
+| [ServerWatch-Android](https://github.com/umair935/ServerWatch-Android) | Uptime monitor for websites, APIs and servers with down, recovery and SSL expiry alerts, all on the phone | Java, Room, WorkManager |
+| [DoseMate-Android](https://github.com/umair935/DoseMate-Android) | Medicine reminders with Taken and Snooze from the notification, refill alerts and adherence history | Java, Room, AlarmManager |
 | [calculator-app](https://github.com/umair935/calculator-app) | Calculator with a unit-tested calculation engine | Flutter |
 
 **Networking**
@@ -68,7 +71,6 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [projectbridge-pakistan](https://github.com/umair935/projectbridge-pakistan) | Companies post real problems, students form cross-university FYP teams, faculty supervise, finished projects can be licensed. [Live demo](https://projectbridge-pakistan.vercel.app) | Next.js, TypeScript, Tailwind |
 | [portfolio](https://github.com/umair935/portfolio) | My personal site. [Live](https://umair935-portfolio.vercel.app) | HTML, CSS, JavaScript |
 
 ## Experience
@@ -79,7 +81,7 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 | Networking and IT Support | The University of Faisalabad | May 2026 – present |
 | Flutter Developer Intern | Klash (Private) Limited | Jul 2026 – Sep 2026 |
 | IT Intern | Ibrahim Fibres Ltd., head office | Aug 2026 – Sep 2026 |
-| Flutter Developer Intern | Systems Limited | Aug 2025 – Sep 2025 |
+| Information Technology Intern | Systems Limited | Aug 2025 – Sep 2025 |
 | Freelance Web and App Developer | Fiverr and Upwork | Jan 2024 – present |
 
 ## Education and certifications
