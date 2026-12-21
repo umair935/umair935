@@ -4,6 +4,8 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 [Portfolio](https://umair935-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/umair-aslam935) · [Email](mailto:umairanxari935@gmail.com) · Faisalabad, Pakistan
 
+**New preprint:** [ProjectBridge: A Skill-Matched, IP-Aware Platform for University–Industry Final Year Project Collaboration in Pakistan](https://doi.org/10.5281/zenodo.25505229) (Zenodo, 2026)
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -83,6 +85,10 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 | IT Intern | Ibrahim Fibres Ltd., head office | Aug 2026 – Sep 2026 |
 | Information Technology Intern | Systems Limited | Aug 2025 – Sep 2025 |
 | Freelance Web and App Developer | Fiverr and Upwork | Jan 2024 – present |
+
+## Publications
+
+- U. Aslam, "ProjectBridge: A Skill-Matched, IP-Aware Platform for University–Industry Final Year Project Collaboration in Pakistan," preprint, Zenodo, 2026. doi: [10.5281/zenodo.25505229](https://doi.org/10.5281/zenodo.25505229) · [Live demo](https://projectbridge-pakistan.vercel.app)
 
 ## Education and certifications
 
