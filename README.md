@@ -22,9 +22,9 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 ## What I work on
 
-- **Cloud infrastructure as code:** Terraform on AWS, Azure and GCP, with GitHub Actions deploying through OIDC federation instead of stored keys
-- **Containers and delivery:** Docker, Kubernetes with Helm and Argo CD, CI pipelines with security scanning, signed images and monitoring
-- **Backends and apps:** FastAPI and PostgreSQL APIs, Flutter apps on Firebase, native Android apps in Java
+- **Cloud:** AWS, Azure and GCP resources, Linux administration, Docker and Docker Compose
+- **Currently learning:** Terraform, Kubernetes, Helm, GitHub Actions, Prometheus, Grafana, FastAPI and PostgreSQL, through the projects below
+- **Apps:** Flutter apps on Firebase, native Android apps in Java
 - **Networks:** Cisco switching and routing, and Python tooling to audit and back up device configs
 
 ## Featured projects
@@ -68,6 +68,12 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 |---|---|---|
 | [netops-toolkit](https://github.com/umair935/netops-toolkit) | Audit Cisco IOS configs against a hardening baseline, find VLAN mistakes, back up configs over SSH | Python, Netmiko |
 | [TUF-Network-Design](https://github.com/umair935/TUF-Network-Design) | Two-campus university network with VLANs, OSPF and inter-VLAN routing | Cisco Packet Tracer |
+
+**Machine learning**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [student-dropout-predictor](https://github.com/umair935/student-dropout-predictor) | Compares three models on synthetic student data, with a dashboard | Python, scikit-learn, XGBoost, Streamlit |
 
 **Web**
 
