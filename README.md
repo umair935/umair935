@@ -93,7 +93,7 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 
 ## Publications
 
-- U. Aslam, "ProjectBridge: A Skill-Matched, IP-Aware Platform for University–Industry Final Year Project Collaboration in Pakistan," preprint, Zenodo, 2026. doi: [10.5281/zenodo.25505229](https://doi.org/10.5281/zenodo.25505229) · [Live demo](https://projectbridge-pakistan.vercel.app)
+- M. U. Aslam, "ProjectBridge: A Skill-Matched, IP-Aware Platform for University–Industry Final Year Project Collaboration in Pakistan," preprint, Zenodo, 2026. doi: [10.5281/zenodo.25505229](https://doi.org/10.5281/zenodo.25505229) · [Live demo](https://projectbridge-pakistan.vercel.app)
 
 ## Education and certifications
 
