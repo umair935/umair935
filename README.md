@@ -80,7 +80,6 @@ Cloud and DevOps engineer in training, with a background in Flutter development.
 | Role | Where | When |
 |---|---|---|
 | Cloud Intern | HashX Ltd., remote | Apr 2026 – present |
-| Networking and IT Support | The University of Faisalabad | May 2026 – present |
 | Flutter Developer Intern | Klash (Private) Limited | Jul 2026 – Sep 2026 |
 | IT Intern | Ibrahim Fibres Ltd., head office | Aug 2026 – Sep 2026 |
 | Information Technology Intern | Systems Limited | Aug 2025 – Sep 2025 |
